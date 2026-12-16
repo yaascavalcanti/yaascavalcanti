@@ -1,40 +1,50 @@
-<table>
-  <tr>
-    <td width="60%" valign="top">
-      <h2>Oieeee, seja bem-vindo(a) 👋</h2>
-      <p>
-        Me chamo <b>Yasmin Cavalcanti</b>, sou estudante de tecnologia e desenvolvedora em formação!
-      </p>
-      <ul>
-        <li>💻 Focada em <b>Desenvolvimento Web Front-end</b></li>
-        <li>🌱 Aprendendo na prática com projetos em HTML, CSS e JavaScript</li>
-        <li>✨ Apaixonada por criar interfaces bonitas e funcionais</li>
-      </ul>
-    </td>
-    <td width="40%" align="center">
-      <!-- GIF estético de código/setup (pode trocar o link se quiser outro GIF) -->
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260" alt="Coding GIF" />
-    </td>
-  </tr>
-</table>
+### Oieeee, eu sou a Yasmin Cavalcanti! 👋
+
+<img align="right" width="190" src="https://media1.tenor.com/m/ldWVE-JVx7MAAAAC/oi.gif" alt="GIF de boas-vindas" />
+
+*Formada em **Desenvolvimento de Sistemas** pelo **SENAI*** 🎓  
+*Focada em Desenvolvimento Web Front-end & interfaces funcionais* ✨
+
+[![Follow @yaascavalcanti](https://img.shields.io/github/followers/yaascavalcanti?label=Follow&style=social)](https://github.com/yaascavalcanti)
+
+<br/>
+
+#### 👩‍💻 Um pouco mais sobre mim...
+
+```javascript
+const yasmin = {
+  pronouns: "she" | "her",
+  education: "Desenvolvimento de Sistemas - SENAI",
+  code: ["HTML", "CSS", "JavaScript", "Vue", "TypeScript", "C#"],
+  tools: ["Git", "GitHub", "VS Code"],
+  focus: "Desenvolvimento Web Front-end",
+  status: "Construindo projetos práticos e aprimorando habilidades 🚀"
+};
+```
+
+<br clear="right"/>
 
 ---
 
 ### 🛠️ Stack
 
-**Languages & Frontend**
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js" />
-  </a>
+<p align="left">
+  <img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)" alt="HTML5" />
+  <img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)" alt="CSS3" />
+  <img src="[https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)" alt="JavaScript" />
+  <img src="[https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)" alt="Vue.js" />
+  <img src="[https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)" alt="TypeScript" />
+  <img src="[https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)" alt="C#" />
+  <br/>
+  <img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)" alt="Git" />
+  <img src="[https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)" alt="GitHub" />
+  <img src="[https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)" alt="VS Code" />
 </p>
 
-**Tools & Version Control**
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-  </a>
-</p>
+<div align="center">
+  <br/>
+  <img src="./banner.gif" width="420" alt="GIF animado" />
+</div>
 
 ---
 
@@ -47,13 +57,9 @@
 
 ---
 
-### ⭐ GitHub Stats
-
 <div align="center">
-  <a href="https://github.com/yaascavalcanti">
-    <img height="165em" src="https://github-readme-stats.vercel.app/api?username=yaascavalcanti&show_icons=true&theme=tokyonight&hide_border=true" />
-    <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yaascavalcanti&layout=compact&theme=tokyonight&hide_border=true" />
-  </a>
+  <br/>
+  <img src="./banner.gif" width="420" alt="GIF animado" />
 </div>
 
 ---
